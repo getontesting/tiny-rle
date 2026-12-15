@@ -1,1 +1,2 @@
-f=require("fs"),[i]=f.globSync("/i*/*"),f.writeFileSync(i.replace(/in/g,"out"),f.readFileSync(i,"utf8").replace(/\d+\n|(.)\1*/g,(m,c)=>m.length+c||""))
+$=require('fs'),[a]=$.globSync('/i*/*')
+$.writeFileSync(a.replace(/in/g,'out'),$.readFileSync(a,'utf8').replace(/\d+\n|(.)\1*/g,($,n)=>$.length+n||''))
