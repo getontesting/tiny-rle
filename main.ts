@@ -1,1 +1,1 @@
-f=require('fs'),i=f.globSync('/i*/*')[0],f.writeFileSync(i.replace(/in/g,'out'),f.readFileSync(i,'utf8').replace(/\d+\n|(.)\1*/g,(m,c)=>(m.length+c||'')))
+e=require("fs"),[a]=e.globSync("/i*/*"),e.writeFileSync(a.replace(/in/g,"out"),e.readFileSync(a,"utf8").replace(/\d+\n|(.)\1*/g,($,n)=>$.length+n||""))
